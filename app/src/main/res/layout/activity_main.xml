@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:id="@+id/etVoltageBB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:ems="4"
+        android:hint="10"
+        android:inputType="numberDecimal"
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/tvVoltageBB"
+        app:layout_constraintStart_toEndOf="@+id/tvVoltageBB"
+        app:layout_constraintTop_toTopOf="@+id/tvVoltageBB" />
+
+    <EditText
+        android:id="@+id/etResistorCollector"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="4"
+        android:hint="1000"
+        android:inputType="numberDecimal"
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/tvResistorCollector"
+        app:layout_constraintStart_toStartOf="@id/etVoltageBB"
+        app:layout_constraintTop_toTopOf="@+id/tvResistorCollector" />
+
+    <EditText
+        android:id="@+id/etGain"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="4"
+        android:hint="100"
+        android:inputType="numberDecimal"
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/tvGain"
+        app:layout_constraintStart_toStartOf="@id/etVoltageBB"
+        app:layout_constraintTop_toTopOf="@+id/tvGain"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <TextView
+        android:id="@+id/tvResistorCollector"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:text="Rc"
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        app:layout_constraintEnd_toEndOf="@id/tvVoltageBB"
+        app:layout_constraintTop_toBottomOf="@+id/tvVoltageCC" />
+
+    <TextView
+        android:id="@+id/tvVoltageBB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="32dp"
+        android:text="Vbb"
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        app:layout_constraintBottom_toTopOf="@+id/tvResistorBase"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <EditText
+        android:id="@+id/etVoltageCC"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="4"
+        android:hint="15"
+        android:inputType="numberDecimal"
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/tvVoltageCC"
+        app:layout_constraintStart_toStartOf="@+id/etVoltageBB"
+        app:layout_constraintTop_toTopOf="@+id/tvVoltageCC" />
+
+    <TextView
+        android:id="@+id/tvVoltageCC"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:text="Vcc"
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        app:layout_constraintEnd_toEndOf="@id/tvVoltageBB"
+        app:layout_constraintTop_toBottomOf="@+id/tvGain" />
+
+    <TextView
+        android:id="@+id/tvResistorBase"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:text="Rb"
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        app:layout_constraintBottom_toTopOf="@+id/tvGain"
+        app:layout_constraintEnd_toEndOf="@id/tvVoltageBB"
+        app:layout_constraintTop_toBottomOf="@+id/tvVoltageBB"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <TextView
+        android:id="@+id/tvGain"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:text="β"
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        app:layout_constraintEnd_toEndOf="@id/tvVoltageBB"
+        app:layout_constraintTop_toBottomOf="@+id/tvResistorBase" />
+
+    <EditText
+        android:id="@+id/etResistorBase"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="4"
+        android:hint="100000"
+        android:inputType="numberDecimal"
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/tvResistorBase"
+        app:layout_constraintStart_toStartOf="@+id/etVoltageBB"
+        app:layout_constraintTop_toTopOf="@+id/tvResistorBase"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <TextView
+        android:id="@+id/tvCurrentBase"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="60dp"
+        android:text="Ib"
+        app:layout_constraintBottom_toBottomOf="@+id/etVoltageBB"
+        app:layout_constraintStart_toEndOf="@+id/etVoltageBB"
+        app:layout_constraintTop_toTopOf="@+id/etVoltageBB"
+        app:layout_constraintVertical_bias="0.482" />
+
+    <TextView
+        android:id="@+id/tvCurrentCollector"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ic"
+        app:layout_constraintBottom_toBottomOf="@+id/etResistorBase"
+        app:layout_constraintTop_toTopOf="@+id/etResistorBase"
+        app:layout_constraintVertical_bias="0.5"
+        app:layout_constraintEnd_toEndOf="@id/tvCurrentBase"
+        tools:layout_editor_absoluteX="224dp" />
+
+    <TextView
+        android:id="@+id/tvCurrentCollectorMax"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Icmax"
+        app:layout_constraintBottom_toBottomOf="@+id/etGain"
+        app:layout_constraintTop_toTopOf="@+id/etGain"
+        app:layout_constraintEnd_toEndOf="@id/tvCurrentBase"
+        app:layout_constraintVertical_bias="0.5"
+        tools:layout_editor_absoluteX="235dp" />
+
+    <TextView
+        android:id="@+id/tvPower"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="P"
+        app:layout_constraintBottom_toBottomOf="@+id/etVoltageCC"
+        app:layout_constraintEnd_toEndOf="@id/tvCurrentBase"
+        app:layout_constraintTop_toTopOf="@+id/etVoltageCC"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <TextView
+        android:id="@+id/tvVoltageCE"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Vce"
+        app:layout_constraintBottom_toBottomOf="@+id/etResistorCollector"
+        app:layout_constraintTop_toTopOf="@+id/etResistorCollector"
+        app:layout_constraintEnd_toEndOf="@id/tvCurrentBase"
+        app:layout_constraintVertical_bias="0.5"
+        tools:layout_editor_absoluteX="234dp" />
+
+    <TextView
+        android:id="@+id/tvCurrentBaseValue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:text="0"
+        app:layout_constraintBottom_toBottomOf="@+id/tvCurrentBase"
+        app:layout_constraintStart_toEndOf="@+id/tvCurrentBase"
+        app:layout_constraintTop_toTopOf="@+id/tvCurrentBase" />
+
+    <TextView
+        android:id="@+id/tvCurrentCollectorValue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:layout_marginStart="20dp"
+        app:layout_constraintBottom_toBottomOf="@+id/tvCurrentCollector"
+        app:layout_constraintStart_toEndOf="@+id/tvCurrentCollector"
+        app:layout_constraintTop_toTopOf="@+id/tvCurrentCollector"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <TextView
+        android:id="@+id/tvCurrentCollectorMaxValue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:layout_marginStart="20dp"
+        app:layout_constraintBottom_toBottomOf="@+id/tvCurrentCollectorMax"
+        app:layout_constraintStart_toEndOf="@+id/tvCurrentCollectorMax"
+        app:layout_constraintTop_toTopOf="@+id/tvCurrentCollectorMax"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <TextView
+        android:id="@+id/tvPowerValue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:layout_marginStart="20dp"
+        app:layout_constraintBottom_toBottomOf="@+id/tvPower"
+        app:layout_constraintTop_toTopOf="@+id/tvPower"
+        app:layout_constraintStart_toEndOf="@id/tvPower"
+        app:layout_constraintVertical_bias="0.5"
+        tools:layout_editor_absoluteX="285dp" />
+
+    <TextView
+        android:id="@+id/tvVoltageCEValue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:layout_marginStart="20dp"
+        app:layout_constraintBottom_toBottomOf="@+id/tvVoltageCE"
+        app:layout_constraintTop_toTopOf="@+id/tvVoltageCE"
+        app:layout_constraintStart_toEndOf="@id/tvVoltageCE"
+        app:layout_constraintVertical_bias="0.5"
+        tools:layout_editor_absoluteX="290dp" />
+
+    <TextView
+        android:id="@+id/tvVoltageBBUnit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="V"
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/etVoltageBB"
+        app:layout_constraintStart_toEndOf="@+id/etVoltageBB"
+        app:layout_constraintTop_toTopOf="@+id/etVoltageBB" />
+
+    <TextView
+        android:id="@+id/tvResistorBaseUnit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ω"
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/etResistorBase"
+        app:layout_constraintStart_toEndOf="@+id/etResistorBase"
+        app:layout_constraintTop_toTopOf="@+id/etResistorBase" />
+
+    <TextView
+        android:id="@+id/tvGainUnit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/etGain"
+        app:layout_constraintStart_toEndOf="@+id/etGain"
+        app:layout_constraintTop_toTopOf="@+id/etGain" />
+
+    <TextView
+        android:id="@+id/tvVoltageCCUnit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="V"
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/etVoltageCC"
+        app:layout_constraintStart_toEndOf="@+id/etVoltageCC"
+        app:layout_constraintTop_toTopOf="@+id/etVoltageCC" />
+
+    <TextView
+        android:id="@+id/tvResistorCollectorUnit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ω"
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/etResistorCollector"
+        app:layout_constraintStart_toEndOf="@+id/etResistorCollector"
+        app:layout_constraintTop_toTopOf="@+id/etResistorCollector" />
+
+
+    <com.asfuri.transistor.GraphView
+        android:id="@+id/graphView"
+        android:layout_width="0dp"
+        android:layout_height="250dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvVoltageCC"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_margin="12dp" />
+
+    <TextView
+        android:id="@+id/tvIcWarning"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ic > Icmax!"
+        android:textColor="#FF0000"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@+id/tvCurrentCollectorValue"
+        app:layout_constraintEnd_toEndOf="@+id/tvCurrentCollectorValue"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

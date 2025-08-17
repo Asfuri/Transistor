@@ -1,0 +1,7 @@
+<resources>
+    <string name="invalid_rb">Invalid Rb</string>
+    <string name="invalid_beta">Invalid β</string>
+    <string name="invalid_rc">Invalid Rc</string>
+    <string name="app_name">Transistor</string>
+</resources>
+
